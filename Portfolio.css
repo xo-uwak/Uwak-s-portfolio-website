@@ -1,0 +1,554 @@
+body{
+  background-color: #e1ebed;
+}
+.heroSection{
+  min-height: 70vh;
+  width: 100%;
+  background-position:center ;
+  background-size: cover;
+  position: relative;
+  background-image:linear-gradient(rgba(75, 73, 73, 0.5), rgba(111, 8, 92, 0.5)), url(Images/altumcode-dMUt0X3f59Q-unsplash.jpg) ;
+}
+
+.navSection{
+  background-color: rgb(245, 233, 241);
+  color: plum;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 50px;
+  
+}
+
+
+.navLinks ul li{
+  list-style: none ;
+  display: inline-block;
+  position: relative;
+  padding: 2px 10px;
+}
+.navLinks ul li a{
+  text-decoration: none;
+  font-size: 15px;
+  color: purple;
+  font-size:20px ;
+}
+
+.heroBody{
+  
+  padding: 50px;
+  margin: auto;
+  color:#e3eed4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3rem 8%;
+  flex-wrap: wrap;
+ 
+}
+
+ .break{
+  font-size: 60px;
+  margin: 0;
+  font-weight: 900;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-style: oblique;
+color:black;
+ }
+
+ .hello{
+  font-size: 60px;
+  font-weight: 100;
+  font-style: oblique;
+  margin: 0px;
+ }
+ .webDev{
+  font-size: 40px;
+  font-weight: 600;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin: 0;
+  font-style: oblique;
+ }
+ .note{
+ line-height: 2rem;
+
+ font-size: 20px;
+ font-weight: 100;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-style: oblique;
+ }
+
+ .welcomeText button{
+  padding: 10px;
+  background-color: rgb(174, 5, 109);
+  color: whitesmoke;
+  border-radius: 20px;
+  width: 150px;
+  border: 1px solid  rgb(174, 5, 109);
+  font-size: 15px;
+  margin-right: 20px;
+ }
+ .welcomeText{
+  padding-top: 100px;
+ }
+
+  
+ 
+ .hero-img {
+  flex: 1;
+  text-align: right;
+  
+}
+.hero-img img {
+ object-fit: contain;
+  width: 100%;
+  height: 100%;
+  border-radius: 100px;
+  
+}
+
+ .skillsBody{
+padding-bottom:100px;
+ background-color: #e1ebed;
+ font-family:  'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.about{
+  background-color: #e1ebed;
+  font-family:  'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.abtTxt h1{
+  font-size: 50px;
+ color:  rgb(109, 37, 89);
+margin-bottom: 0;
+ 
+}
+.abtTxt p{
+  font-size: 17px;
+ color: rgb(62, 16, 62);
+ font-family:  sans-serif;
+ font-weight: bold;
+ margin-top: 0;
+
+}
+
+.abtTxt{
+  align-items: center;
+ margin-right: 50px;
+  padding-left:30px ;
+  padding-right: 30px;
+  padding-bottom: 20px;
+
+  border-radius: 30px;
+  box-shadow:0 5px 5px 5px  rgba(70, 36, 57, 0.5);
+ 
+}
+.aboutContainer{
+display: flex;
+  margin: auto;
+  padding: 20px;
+gap: 60px;
+padding-top: 50px;
+
+}
+  
+
+.aboutImg{
+  width: 400px;
+  height: 400px;
+  margin-left: 50px;
+}
+
+
+.aboutImg img{
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  border-radius: 30px;
+  box-shadow:0 5px 5px 5px  rgba(70, 36, 57, 0.5);
+  border: 5px solid rgb(109, 37, 89);
+}
+
+
+ .info-Container{
+  padding: 15px;
+  display: flex;
+  gap: 50px;
+  border: 3px solid rgb(109, 37, 89);
+  margin-bottom: 10px;
+ }
+
+ .btn{
+  padding: 10px;
+  background-color: rgb(109, 37, 89);
+  color: whitesmoke;
+  border-radius: 20px;
+  width: 150px;
+  border: 1px solid  rgb(109, 37, 89);
+  font-size: 15px;
+  margin-right: 20px;
+ }
+
+ .skillsBody h1{
+  text-align: center;
+  font-size: 50px;
+  color:rgb(62, 16, 62);
+  margin-bottom: 0;
+  padding: 20px;
+  padding-bottom: 25px;
+  }
+  .skills{
+    border-radius: 20px;
+    box-shadow:0 5px 5px 5px  rgba(47, 8, 47, 0.5);
+  background-color: #e1ebed;
+  width: 300px;
+    height: 170px;
+  }
+
+
+  .skills img{
+    width: 100px;
+    height: 100px;
+    margin-left: 90px;
+    margin-top: 30px;
+  }
+  
+  
+  
+  .skillsContainer{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: auto;
+  }
+  
+  .skills h2{
+    color: rgb(62, 16, 62);
+    font-size: 20px;
+    text-align: center;
+    margin-top: 0;
+    padding-right: 20px;
+  }
+
+  .skillsBody{
+   border-radius: 10px;
+    box-shadow:0 5px 5px 5px  rgba(47, 8, 47, 0.5);
+  }
+
+  .portfolioContainer{
+   padding-top: 0;
+    display: flex;
+   
+    gap: 30px;
+    padding: 20px;
+    background-color: #e1ebed;
+  }
+
+  .portfolioSection{
+    border-radius: 10px;
+    box-shadow:0 2px 2px 2px  rgba(55, 3, 55, 0.5);
+    padding-bottom: 200px;
+  }
+
+  .portfolioSection h1{
+    font-size: 60px;
+    color: rgb(62, 16, 62);
+    margin-top: 60px;
+    padding-top: 50px;
+   margin-bottom: 0;
+    margin-left: 40px;
+    
+  }
+  .heading{
+    font-size: 20px;
+    color: rgb(62, 16, 62);
+    margin: 0;
+    margin-left: 40px;
+  }
+  
+  .webPage{
+    object-fit: contain;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow:0 5px 5px 5px  rgba(55, 3, 55, 0.5);
+  }
+
+
+  .portfolio{
+    border-radius: 10px;
+    background-color: #dccfed;
+    padding: 10px;
+    
+    box-shadow:0 2px 3px 3px  rgba(55, 3, 55, 0.5);
+ 
+  }
+
+  .icon{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+  }
+
+  .webPageTitle h2{
+    font-size: 20px;
+    margin-bottom: 0;
+    color: rgb(37, 1, 37);
+    margin: 10px;
+  }
+
+  .webPageTitle p{
+    font-size: 15px;
+    color: rgb(42, 2, 42);
+    margin: 10px;
+  }
+  .webPageTitle button{
+    width: 192px;
+    height: 35px;
+    border: rgb(107, 11, 86);
+    background-color:   rgb(107, 11, 86);
+    color: whitesmoke;
+    font-size: 15px;
+    border-radius: 13px;
+    gap: 20px;
+    margin: 5px;
+  }
+
+ 
+
+
+ 
+  .bodyy h1{
+    color: rgb(42, 2, 42) ;
+    font-size: 40px;
+    font-weight: 700;
+    font-style: oblique;
+    padding-top: 50px;
+    
+  }
+
+  .contact-me{
+    font-size: 30px;
+   color:  rgb(42, 2, 42) ;
+   margin-top: 60px;
+   
+  }
+
+  .bodyy p{
+    font-size: 20px;
+    color:rgb(42, 2, 42) ;
+    margin-top: 0;
+  }
+
+  .bodyy{
+    margin: 50px;
+    margin-top: 0;
+  }
+  .contact-container{
+    display: flex;
+    justify-content: space-between;
+    background-color:#dccfed;
+   
+  }
+  .btn1{
+    color: whitesmoke;
+    background-color: rgb(93, 21, 81);
+   }
+
+   .btn1:hover{
+    background-color: rgb(255, 214, 244);
+    color: rgb(70, 23, 60);
+    cursor: pointer;
+   }
+ .bodyy button{
+  padding: 10px;
+  font-size: 15px;
+  margin: 10px;
+  margin-top: 0;
+  border: 3px solid rgb(107, 11, 86);
+  border-radius: 20px;
+ }
+  .btn2{
+    background-color: #dccfed;
+  }
+
+  .btn2:hover{
+    background-color: rgb(107, 11, 86);
+    color: whitesmoke;
+    cursor: pointer;
+  }
+
+ 
+
+  .contacts{
+    display: flex;
+    gap: 70px;
+    
+
+  }
+
+  .Contact-form{
+    width: 400px;
+    padding: 20px;
+    box-shadow:0 2px 3px 3px  rgba(55, 3, 55, 0.5);
+    margin: 70px;
+    margin-left: 10px;
+    border-radius: 10px;
+  }
+
+  form{
+    display: flex;
+    flex-direction: column;
+   gap: 5px;
+  }
+
+  .form label, .Contact-form p{
+    font-size: 20px;
+    color: rgb(42, 2, 42);
+  }
+
+  input{
+    width: 100%;
+    height: 30px;
+    border: 2px solid purple;
+    border-radius: 10px;
+    background-color: rgb(251, 231, 251);
+  }
+ 
+  .form textarea{
+    border: 2px solid purple;
+    border-radius: 10px;
+    background-color: rgb(251, 231, 251);
+  }
+
+  .Contact-form button{
+  padding: 10px;
+    font-size: 20px;
+    background-color: rgb(109, 37, 89);
+    color: whitesmoke;
+    border-radius: 10px;
+    border: 2px solid rgb(109, 37, 89);
+    margin: 10px;
+  }
+
+  .Contact-form button:hover,  .webPageTitle button:hover, .btn:hover, .welcomeText button:hover{
+    cursor: pointer;
+    background-color: rgb(251, 231, 251);
+    color:  rgb(109, 37, 89) ;
+    border: 2px solid rgb(109, 37, 89);
+  }
+
+  .contacts-info img{
+    width: 50px;
+    margin-left: 30px;
+  }
+
+  footer{
+    background-color: rgb(109, 37, 89);
+    text-align: center;
+  }
+  footer h1{
+    padding-top: 20px;
+    margin-bottom: 0;
+    color: whitesmoke;
+  }
+  footer img{
+    width: 10%;
+  }
+
+
+@media (max-width:750px){
+  .welcomeText{
+    padding-top: 40px;
+  }
+
+  .welcomeText button{
+  margin-top: 5px;
+  }
+
+  .heroBody{
+ 
+    margin: auto;
+    display: flex;
+    align-items: center;
+  flex-direction: column-reverse;
+  padding: 50px;
+  }
+
+  .aboutContainer{
+    display: flex;
+      margin: auto;
+    flex-direction: column;
+ 
+    }
+
+    .abtTxt{
+      align-items: center;
+      padding-top: 20px;
+      padding-left: 20px;
+    }
+
+    .about{
+      height: 132vh;
+    }
+
+    .aboutImg{
+      width: 300px;
+      height: 300px;
+      margin-left: 5px;
+    }
+    
+    .abtTxt{
+     margin-right: 1px;}
+
+     .info-Container{
+      padding: 15px;
+      display: flex;
+      gap: 0;
+      flex-direction: column;
+     }
+
+     
+  .skillsContainer{
+  
+   flex-direction: column;
+   gap: 30px;
+  }
+
+  .skills{
+   margin-left: 37px;
+  }
+ 
+  
+
+  .portfolioContainer{
+    padding-top: 100px;
+  
+    flex-direction: column;
+     padding: 10px;
+   }
+
+   
+  .portfolio{
+     
+    padding: 10px;
+    box-shadow:0 5px 5px 5px  rgba(55, 3, 55, 0.5);
+  }
+  .contact-container{
+    flex-direction: column;
+  }
+  .Contact-form{
+    width: 80%;
+    margin-top: 20px;
+  }
+
+  .bodyy{
+    margin: 15px;
+  }
+  .contacts{
+    flex-direction: column;
+    gap: 10px;
+  }
+  .contact-me{
+    margin-top: 40px;
+  }
+ }
